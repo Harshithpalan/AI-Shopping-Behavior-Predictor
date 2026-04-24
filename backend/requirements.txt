@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+scikit-learn
+xgboost
+shap
+numpy
+pydantic
+python-multipart
+sqlite3
